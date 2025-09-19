@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Project_3</string>
+    <string name="btn">Send</string>
+    <string name="input">Tuliskan Pesan Anda</string>
+    <string name="Secondpage">Massage Received </string>
+    <string name="Secondpage2">Menerima Pesan</string>
+</resources>
